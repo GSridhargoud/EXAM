@@ -1,0 +1,5 @@
+####
+POST  http://localhost:4004/odata/v4/my/SalesOrderApprovel(1)/approvaSalesOrder
+
+####
+POST  http://localhost:4004/odata/v4/my/SalesOrderApprovel(1)/rejectSalesOrder
